@@ -18,9 +18,8 @@ Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 - Perfil no Google ("Nutricionista Barbara Bilhalva"): endereço, telefone, acessibilidade, formas de pagamento, nota 5,0 (10 avaliações) e os depoimentos.
 - Cartão de visita publicado no perfil do Google: nome completo, CRN2 19196-D e a clínica (AK Concept).
 - Post "Atendimento Nutricional" publicado no perfil do Google: lista de serviços.
-- Fundo do topo (hero): imagem enviada pelo Studio Tchê.
+- Fundo do topo (hero) e foto da seção "Sobre": imagens enviadas pelo Studio Tchê.
 - Fotos do perfil no Google: recepção da AK Concept (clínica) e mesa de atendimento.
-- Capa de um reel do Instagram: foto da seção "Sobre".
 - Instagram [@nutri.barbarabilhalva](https://www.instagram.com/nutri.barbarabilhalva/): identidade visual e bio ("Emagrecimento com método e estratégia · Consultas online & presenciais").
 
 ## Imagens que mudam por cliente
@@ -30,13 +29,13 @@ São sempre quatro, em `public/assets/images/`:
 | Imagem | Arquivo | Tamanho |
 | --- | --- | --- |
 | Fundo do hero (desktop e celular) | `hero-barbara-bilhalva.webp` · `hero-mobile-barbara-bilhalva.webp` | 1920×1000 · 800×850 |
-| Sobre a profissional | `sobre-barbara-bilhalva.webp` | 460×600 |
+| Sobre a profissional | `sobre-barbara-bilhalva.webp` | 460×600 (exportada em 920×1200 para telas retina) |
 | Clínica | `consultorio-barbara-bilhalva.webp` | 580×380 |
 | Atendimento | `atendimento-barbara-bilhalva.webp` | 580×380 |
 
 ## Pendências antes da publicação definitiva
 
-- Fotos profissionais da Bárbara: as fotos dela que existem online são pequenas (o "Sobre" vem da capa de um reel), e a foto de atendimento é a mesa vazia. Pedir a ela um retrato em boa resolução, uma foto de formatura e uma foto atendendo.
+- Foto da Bárbara atendendo: hoje a imagem acima do mapa é a mesa de atendimento vazia.
 - Confirmar com a profissional: e-mail de contato (campo `email`, hoje vazio) e dias e horários (o Google mostra "aberto 24 horas").
 
 ## Desenvolvimento
