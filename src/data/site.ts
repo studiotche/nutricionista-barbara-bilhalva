@@ -2,7 +2,8 @@
 // - Perfil no Google ("Nutricionista Barbara Bilhalva"): endereço, telefone, acessibilidade, formas de
 //   pagamento, nota 5,0 (10 avaliações), depoimentos e as fotos da clínica e do consultório.
 // - Cartão de visita publicado no perfil do Google: nome completo, CRN2 19196-D e a clínica (AK Concept).
-// - Post "Atendimento Nutricional" no perfil do Google: serviços e o retrato usado no fundo do topo (hero).
+// - Post "Atendimento Nutricional" no perfil do Google: lista de serviços.
+// - Imagem do fundo do topo (hero): enviada pelo Studio Tchê.
 // - Instagram @nutri.barbarabilhalva: identidade visual (ameixa e dourado) e bio
 //   ("Emagrecimento com método e estratégia · Consultas online & presenciais") e a foto da seção "Sobre" (capa de um reel).
 
@@ -84,7 +85,7 @@ export const site = {
   ],
   // Textos alternativos das quatro imagens que mudam por cliente.
   alts: {
-    hero: "Nutricionista Bárbara Bilhalva, de blazer branco, sorrindo",
+    hero: "Nutricionista Bárbara Bilhalva, de jaleco branco, no consultório",
     about: "Retrato da nutricionista Bárbara Bilhalva, sorrindo, de cabelos longos",
     consultorio:
       "Recepção da AK Concept, clínica onde fica o consultório da nutricionista Bárbara Bilhalva no bairro Niterói, em Canoas",
